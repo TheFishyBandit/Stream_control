@@ -1,0 +1,5 @@
+node_modules/
+server/.env
+server/tokens.json
+server/uploads/*
+!server/uploads/.gitkeep

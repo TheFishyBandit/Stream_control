@@ -1,0 +1,16 @@
+{
+  "name": "stream-control-server",
+  "version": "1.0.0",
+  "description": "Local server powering a Twitch moderator overlay: real-time drawing and image/gif placement over an OBS browser source.",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "gen-token": "node scripts/gen-token.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.2.0",
+    "ws": "^8.18.0"
+  }
+}

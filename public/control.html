@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stream Control - Moderator Panel</title>
+  <link rel="stylesheet" href="control.css" />
+</head>
+<body>
+  <div id="invalid-token" class="hidden">
+    <h1>Invalid or missing link</h1>
+    <p>This control panel link is missing a valid token. Ask your streamer for your personal link.</p>
+  </div>
+
+  <div id="app" class="hidden">
+    <header>
+      <h1>Stream Control</h1>
+      <span id="mod-label"></span>
+      <span id="status" class="status">connecting&hellip;</span>
+    </header>
+
+    <section class="panel">
+      <h2>Draw</h2>
+      <div id="palette" class="palette"></div>
+      <div class="canvas-wrap">
+        <canvas id="draw-canvas"></canvas>
+        <div id="placement-hint" class="placement-hint hidden">Click on the canvas to place your image</div>
+      </div>
+      <button id="clear-draw-btn" class="danger">Clear Drawing</button>
+    </section>
+
+    <section class="panel">
+      <h2>Image / GIF</h2>
+      <input id="file-input" type="file" accept="image/png,image/jpeg,image/gif,image/webp" />
+      <div id="upload-status"></div>
+      <p class="hint">Upload, then click on the canvas above to place it on stream.</p>
+      <div class="duration-row">
+        <span>Duration:</span>
+        <div id="duration-options" class="duration-options"></div>
+      </div>
+      <button id="clear-media-btn" class="danger">Clear All Media</button>
+    </section>
+  </div>
+
+  <script src="shared/protocol.js"></script>
+  <script src="control.js"></script>
+</body>
+</html>
